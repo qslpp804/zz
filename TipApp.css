@@ -1,0 +1,54 @@
+/* 基础样式 */
+body {
+    margin: 0;
+    font-family: '微软雅黑', 'Microsoft YaHei', sans-serif;
+    overflow: hidden; /* 防止出现滚动条 */
+    background-color: #f0f0f0;
+}
+
+/* 窗口通用样式 */
+.window {
+    position: absolute;
+    width: 320px;
+    height: 100px;
+    border: 1px solid #ccc;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 16px;
+    padding: 10px;
+    box-sizing: border-box;
+    cursor: pointer;
+    transition: transform 0.1s ease;
+}
+
+.window:active {
+    transform: scale(0.98);
+}
+
+/* 初始窗口样式 */
+#initial-window {
+    background-color: cyan;
+    /* 使用Flexbox居中 */
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* 结束信息样式 */
+#end-message {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 24px;
+    color: #333;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.8);
+    padding: 20px;
+    border-radius: 10px;
+    display: none; /* 默认隐藏 */
+}
